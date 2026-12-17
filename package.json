@@ -1,0 +1,1 @@
+{"dependencies":{"javascript-obfuscator":"^4.1.0","js-beautify":"^1.15.4","node-telegram-bot-api":"^0.66.0"},"description":"Telegram bot that obfuscates and deobfuscates JavaScript code. Send it code or a .js file, get the result back as a file.","license":"MIT","main":"bot.js","name":"obfuscator-bot","scripts":{"start":"node bot.js"},"version":"1.0.0"}
