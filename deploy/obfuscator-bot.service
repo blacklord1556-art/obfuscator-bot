@@ -1,0 +1,16 @@
+[Unit]
+Description=Obfuscator / Deobfuscator Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=boxd
+WorkingDirectory=/home/boxd/obfuscator-bot
+Environment=SETUP_PORT=8790
+ExecStart=/usr/local/bin/node bot.js
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
